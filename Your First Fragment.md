@@ -14,9 +14,13 @@ val AFragment = fragment {
 This basic example will only add a glowstone dust in slot 0, but we
 can see the result by rendering it in a player inventory as so:
 
-<div>
 ```kotlin
 val player: Player // = ...
 ```
+
+<div>
+<pre language="kotlin">
+val player: Player // = ...
+</pre>
 </div>
 
