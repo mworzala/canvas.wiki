@@ -26,7 +26,7 @@ val player: Player // = ...
 ```
 
 </div>
-<div width="20%">
+<div width="20px">
 
 ```java
 // Java code
