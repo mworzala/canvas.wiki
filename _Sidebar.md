@@ -7,7 +7,7 @@
 * [Naming Conventions](Naming-Conventions) (tba)
 * [Java Interop](Java-Interop) (tba)
 * Internals (tba)
-
-- [Future Work](Future)
-- Release Candidates (tba)
+---
+* [Future Work](Future)
+* Release Candidates (tba)
   * Test
