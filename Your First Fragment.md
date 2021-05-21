@@ -18,15 +18,26 @@ can see the result by rendering it in a player inventory as so:
 val player: Player // = ...
 ```
 
-<div>
-<div>
+<style>
+#abc {
+    display: flex;
+    justify-content: space-between;
+}
+
+.code {
+    width: 48%;
+}
+</style>
+
+<div id="abc">
+<div class="code kotlin">
 
 ```kotlin
 // kotlin code 
 ```
 
 </div>
-<div>
+<div class="code java">
 
 ```java
 // Java code
