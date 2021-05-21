@@ -73,6 +73,6 @@ should look like the following, and the bottom button should be clickable.
   <img src="img/composition.png">
 </p>
 
-See [Fragment Data](Fragment-Data) for passing data between fragments.
+See [Passing Data](Passing-Data) for passing data between fragments.
 
 See [State](State) for Fragment state.
