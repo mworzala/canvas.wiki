@@ -6,7 +6,7 @@ Everything is better with examples, so here is a very basic fragment:
 > See [Naming Conventions](Naming-Conventions) on why the title is capitalized.
 
 ```kotlin
-val AFragment = fragment {
+val AFragment = fragment(width = 9, height = 1) {
     item(0, Material.GLOWSTONE_DUST)
 }
 ```
@@ -15,23 +15,16 @@ This basic example will only add a glowstone dust in slot 0, but we
 can see the result by rendering it in a player inventory as so:
 
 ```kotlin
+//
 val player: Player // = ...
+val canvas = player.canvas
+
+// Draw the fragment
+canvas.render(AFragment)
 ```
 
-<div float="left">
-<div style="width: 20%">
+The result should look similar to the following:
 
-```kotlin
-// kotlin code 
-```
-
-</div>
-<div width="20px">
-
-```java
-// Java code
-```
-
-</div>
-</div>
-
+<p align="center">
+  <img src="img/first_fragment.png">
+</p>
