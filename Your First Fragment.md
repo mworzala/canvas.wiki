@@ -19,8 +19,19 @@ val player: Player // = ...
 ```
 
 <div>
-<pre language="kotlin">
-val player: Player // = ...
-</pre>
+<div>
+
+```kotlin
+// kotlin code 
+```
+
+</div>
+<div>
+
+```java
+// Java code
+```
+
+</div>
 </div>
 
