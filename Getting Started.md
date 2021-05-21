@@ -6,9 +6,8 @@ Canvas is currently hosted on Jitpack, however, it will most
 likely be moving to Maven Central soon. The latest `TAG` can
 be found [here](https://jitpack.io/#mworzala/canvas).
 
-> :grey_exclamation: You will also need Kotlin to use Canvas. 
-  Instructions can be found 
-  [here](https://kotlinlang.org/docs/gradle.html).
+> You will also need Kotlin to use Canvas. Instructions can 
+  be found [here](https://kotlinlang.org/docs/gradle.html).
 
 ```groovy
 repositories {
@@ -20,7 +19,3 @@ dependencies {
     implementation("com.github.mworzala:canvas:TAG")
 }
 ```
-
-
-
-
