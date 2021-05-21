@@ -8,8 +8,6 @@
 * [Java Interop](Java-Interop) (tba)
 * Internals (tba)
 
-<hr>
-
-* [Future Work](Future)
-* Release Candidates (tba)
+- [Future Work](Future)
+- Release Candidates (tba)
   * Test
