@@ -9,5 +9,5 @@ val AFragment = fragment {
 }
 ```
 
-> See [Naming Conventions](Naming Conventions) on why the title is capitalized.
+> See [Naming Conventions](Naming-Conventions) on why the title is capitalized.
 
