@@ -1,7 +1,7 @@
 * [Home](Home)
 * [Getting Started](Getting-Started)
   * [Your First Fragment](Your-First-Fragment)
-  * [Passing Data](Passing-Data) (tba)
+  * [Passing Data](Passing-Data)
   * [State](State)
 * [Slot Events](Slot-Events) (tba)
 * [Hooks](Utilities) (tba)
