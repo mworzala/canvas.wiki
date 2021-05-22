@@ -93,9 +93,9 @@ val TitledFragment = fragment(width = 9, height = 1) {
 
 If we render this now, it will show the title:
 
-
-TODO: This actually isnt implemented yet i'm a liar.
-
+<p align="center">
+  <img src="img/titled_fragment.png">
+</p>
 
 See [Passing Data](Passing-Data) for passing data between fragments.
 
