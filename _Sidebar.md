@@ -6,7 +6,7 @@
 * [Slot Events](Slot-Events) (tba)
 * [Hooks](Utilities) (tba)
 * [Utilities](Utilities) (tba)
-* [Java Interop](Java-Interop) (tba)
+* [Java Interop](Java-Interop)
 * [Naming Conventions](Naming-Conventions) (tba)
 * [Internals](Internals)
 
