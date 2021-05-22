@@ -1,3 +1,7 @@
+TODO
+
+Below is a list of some things I would like to work on in the future.
+
 - Better event support
 - Custom inventory texturing support (with fonts)
 - Refactor props system if possible

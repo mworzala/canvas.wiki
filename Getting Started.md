@@ -19,3 +19,6 @@ dependencies {
     implementation("com.github.mworzala:canvas:TAG")
 }
 ```
+
+See [Your First Fragment](Your-First-Fragment) for a basic
+introduction to Canvas.

@@ -73,6 +73,30 @@ should look like the following, and the bottom button should be clickable.
   <img src="img/composition.png">
 </p>
 
+### Inventory Metadata
+Before moving on, you may have noticed that the inventory is always named
+"Unnamed Canvas" in these examples. This is the default name for canvas
+inventories and must be set by a fragment. It may be set by any fragment,
+but it is common to set it in the root if the name is static. We can 
+modify the very first example to set the inventory name.
+
+> Note that the title property of the inventory is an Adventure Component.
+  The field `sTitle` may also be used for a `String` variant.
+
+```kotlin
+val TitledFragment = fragment(width = 9, height = 1) {
+    inventory.title = Component.text("Titled Inventory")
+
+    item(0, Material.GLOWSTONE_DUST)
+}
+```
+
+If we render this now, it will show the title:
+
+
+TODO: This actually isnt implemented yet i'm a liar.
+
+
 See [Passing Data](Passing-Data) for passing data between fragments.
 
 See [State](State) for Fragment state.
