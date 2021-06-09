@@ -1,3 +1,5 @@
+> This page is outdated (pre-1.0) and needs to be updated.
+
 Canvas is at heart a Kotlin library. It makes heavy use of Kotlin DSLs,
 which do not translate well to Java. Additionally, I have no intention
 of adding Java interop for creating components. To make my point, here

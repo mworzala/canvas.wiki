@@ -15,7 +15,7 @@ changing things to experiment with the system.
   handled internally by Canvas.
 
 ```kotlin
-val WithState = fragment(1, 1) {
+fun WithState() = fragment(1, 1) {
     var number by useState(-1)
 
     println("WithState(number=$number)")
@@ -73,15 +73,15 @@ few basic rules which must be followed.
   - [Immutable Objects in Java](https://www.baeldung.com/java-immutable-object)
 
    This restriction is not absolute, but the following exception is
-   discouraged. You may put mutable accesses to state inside `mutable`
+   discouraged. You may put mutable accesses to state inside unsafe
    blocks as shown in the example below.
 
 ```kotlin
-val MyFragment = fragment {
+fun MyFragment() = fragment {
     var myMutableState by useState(MyMutableClass())
 
     // Anywhere myMutableState is mutated
-    mutate {
+    !{
         // It is valid to do any mutation to
     }
 }

@@ -12,14 +12,14 @@ Consider the following example:
 ```kotlin
 class MyMutableClass {
     var a: Int = 0
-    private var b: Int = 0
+    var b: Int = 0
 
     fun setBToSquare(num: Int) {
         b = num * num
     }
 }
 
-val MyFragment = fragment {
+fun MyFragment() = fragment {
     var myClass by useState(MyMutableClass())
 
     println("myClass($myClass)")
@@ -47,7 +47,7 @@ handle appropriate rerendering of the UI. An updated version of the above
 example can be found below:
 
 ```kotlin
-val MyFragment = fragment {
+fun MyFragment() = fragment {
     var myClass by useState(MyMutableClass())
 
     println("myClass($myClass)")

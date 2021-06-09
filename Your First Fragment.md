@@ -7,7 +7,7 @@ Everything is better with examples, so here is a very basic fragment:
 > See [Naming Conventions](Naming-Conventions)
 
 ```kotlin
-val AFragment = fragment(width = 9, height = 1) {
+fun AFragment() = fragment(width = 9, height = 1) {
     item(0, Material.GLOWSTONE_DUST)
 }
 ```
@@ -21,7 +21,7 @@ val player: Player // = ...
 val canvas = player.canvas
 
 // Draw the fragment
-canvas.render(AFragment)
+canvas.render(FirstFragment::AFragment)
 ```
 
 The result should look like the following:
@@ -36,7 +36,7 @@ That is cool and all, what if you want to listen to a click on that item?
 Simply attach a listener to the slot.
 
 ```kotlin
-val FirstListener = fragment(9, 1) {
+fun FirstListener() = fragment(9, 1) {
     slot(0) {
         item(Material.GLOWSTONE_DUST)
         onClick {
@@ -59,9 +59,9 @@ on the reusability which comes from a component system. As a bonus, using
 fragments within others is super simple!
 
 ```kotlin
-val Composition = fragment(9, 2) {
-    put(FirstFragment, 0)
-    put(FirstListener, 1 * width)
+fun Composition() = fragment(9, 2) {
+    put(FirstFragment(), 0)
+    put(FirstListener(), 1 * width)
 }
 ```
 
@@ -84,7 +84,7 @@ modify the very first example to set the inventory name.
   The field `sTitle` may also be used for a `String` variant.
 
 ```kotlin
-val TitledFragment = fragment(width = 9, height = 1) {
+fun TitledFragment() = fragment(width = 9, height = 1) {
     inventory.title = Component.text("Titled Inventory")
 
     item(0, Material.GLOWSTONE_DUST)
